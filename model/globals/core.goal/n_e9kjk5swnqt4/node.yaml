@@ -1,0 +1,8 @@
+id: n_e9kjk5swnqt4
+kind: core:goal
+title: Effective work
+description: A person of the network does their work effectively and keeps their affairs in order.
+attrs:
+  metric: Share of the affairs of a person that are drawn in their models and move to done
+  statement: Every person of the network does their work effectively and manages their affairs with the network and its product.
+  target: Grows from month to month

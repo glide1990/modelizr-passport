@@ -1,0 +1,8 @@
+id: n_b3qsbsnf8lls
+kind: net:interface
+title: Default project
+description: 'The connector to the additional model of this person: the model of a default project (the hub model default-project-fced), where the work of the first project is drawn.'
+attrs:
+  path: interfaces/x_afbaccd3e187
+  repo: hub:passport-of-kudryakov-b80a
+  side: a

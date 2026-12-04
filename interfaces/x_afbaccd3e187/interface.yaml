@@ -1,0 +1,16 @@
+id: x_afbaccd3e187
+title: Passport of Kudryakov and Default project
+version: 0.1.0
+parties:
+  - side: a
+    name: Passport of Kudryakov
+    model:
+      hub: passport-of-kudryakov-b80a
+      path: model
+    connector: n_b3qsbsnf8lls
+  - side: b
+    name: Default project
+    model:
+      hub: default-project-fced
+      path: model
+    connector: n_ri8yx7yck4b6

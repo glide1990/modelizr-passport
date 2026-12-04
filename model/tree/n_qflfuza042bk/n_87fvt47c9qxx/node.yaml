@@ -1,0 +1,6 @@
+id: n_87fvt47c9qxx
+kind: net:interface
+title: Network owner connector
+description: 'The connector of Kudryakov to the Modelizr network as its owner (the hub model modelizr-network-df4c): the counterpart of the role Owner there. It allows change: the owner decides what the network is.'
+attrs:
+  allows: change

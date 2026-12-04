@@ -1,0 +1,6 @@
+id: n_fr7c7ougf1gx
+kind: net:actor
+title: Modelizr network
+description: 'The Modelizr network as the other party of this passport: it stands here for its own model (the hub model modelizr-network-df4c), where the Studio, the core and the roles Owner, Maintainer and User are drawn.'
+attrs:
+  actorKind: organisation

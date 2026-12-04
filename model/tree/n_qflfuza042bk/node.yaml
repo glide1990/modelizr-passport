@@ -1,0 +1,7 @@
+id: n_qflfuza042bk
+kind: net:actor
+title: Kudryakov
+description: 'The passport of Kudryakov: the public representation of the person who owns this model, their ID and public contract on the network, the one entry point for relations with them. The connectors of the person to external systems are written here; connectors of others attach here.'
+attrs:
+  actorKind: individual
+  passport: true

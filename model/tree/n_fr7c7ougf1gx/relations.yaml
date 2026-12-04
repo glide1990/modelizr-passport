@@ -1,0 +1,22 @@
+- id: r_4njesu04f07h
+  kind: core:valueFlow
+  from: n_fr7c7ougf1gx
+  to: n_qflfuza042bk
+  title: Effective work
+  description: 'What the person takes: the network and its product, the Studio, give the ability to do the work effectively and manage the affairs.'
+  answers:
+    core:value.back:
+      value: 'Development of the network: ideas, models and work the person brings.'
+    core:value.what:
+      value: 'The ability to do the work effectively and keep the affairs in order: the Studio as a working tool, people, models and agents of the network within reach.'
+    core:value.why:
+      value: n_e9kjk5swnqt4
+- id: r_e9kjk5swnqt4
+  kind: core:contributes
+  from: n_fr7c7ougf1gx
+  to: n_e9kjk5swnqt4
+  title: enables
+  description: The network and its Studio put the work and the affairs of a person in one place.
+  answers:
+    core:contributes.how:
+      value: It joins the models and people a person works with and gives the Studio to work on them.

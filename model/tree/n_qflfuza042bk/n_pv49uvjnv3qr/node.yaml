@@ -1,0 +1,9 @@
+id: n_pv49uvjnv3qr
+kind: net:interface
+title: Network user connector
+description: 'The connector of Kudryakov to the Modelizr network as its user (the hub model modelizr-network-df4c): the counterpart of the role User there. The person works with the network as with a product, through the Studio; it allows propose: ideas and requests go to the network.'
+attrs:
+  allows: propose
+  path: interfaces/x_b8c1b6c0798d
+  repo: hub:modelizr-network-df4c
+  side: b

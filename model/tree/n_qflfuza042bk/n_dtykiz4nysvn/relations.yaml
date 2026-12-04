@@ -1,0 +1,6 @@
+- id: r_a07y30a3f2gi
+  kind: core:holds
+  from: n_dtykiz4nysvn
+  to: n_pv49uvjnv3qr
+  title: holds
+  description: The role holds the connector to the network as its user.

@@ -1,0 +1,6 @@
+- id: r_pv49uvjnv3qr
+  kind: core:holds
+  from: n_a07y30a3f2gi
+  to: n_87fvt47c9qxx
+  title: holds
+  description: The role holds the connector to the network as its owner.

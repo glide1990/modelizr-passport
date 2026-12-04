@@ -1,0 +1,6 @@
+- id: r_b3qsbsnf8lls
+  kind: core:holds
+  from: n_4njesu04f07h
+  to: n_5yj7utqiimid
+  title: holds
+  description: The role holds the developer connector that leads to the Modelizr core.

@@ -1,0 +1,22 @@
+- id: r_dtykiz4nysvn
+  kind: core:valueFlow
+  from: n_qflfuza042bk
+  to: n_fr7c7ougf1gx
+  title: Development
+  description: 'What the person gives: the development of the network.'
+  answers:
+    core:value.back:
+      value: The ability to do the work effectively and manage the affairs.
+    core:value.what:
+      value: 'Development of the network and its product: ideas, models, connections and work; as a developer, changes of the core itself.'
+    core:value.why:
+      value: n_q16nli6i7ktf
+- id: r_q16nli6i7ktf
+  kind: core:contributes
+  from: n_qflfuza042bk
+  to: n_q16nli6i7ktf
+  title: develops
+  description: The person develops the network and its product.
+  answers:
+    core:contributes.how:
+      value: Brings ideas, models and work; as owner decides, as a developer changes the core.

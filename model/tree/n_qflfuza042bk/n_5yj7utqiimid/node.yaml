@@ -1,0 +1,9 @@
+id: n_5yj7utqiimid
+kind: net:interface
+title: Developer connector
+description: 'The developer connector of Kudryakov to the Modelizr network: it leads to the Modelizr core (the hub model modelizr-core-a397) and is the counterpart of the role Maintainer there. It allows change: whoever holds it develops the core, its model and its code.'
+attrs:
+  allows: change
+  path: interfaces/x_3008974597e8
+  repo: hub:passport-of-kudryakov-b80a
+  side: a

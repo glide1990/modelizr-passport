@@ -1,0 +1,7 @@
+id: n_lb82veahfepa
+kind: net:person
+title: Kudryakov
+description: Kudryakov, the person this passport belongs to.
+attrs:
+  account: kudryakov
+  role: Owner of this passport; owner, developer and user of the Modelizr network

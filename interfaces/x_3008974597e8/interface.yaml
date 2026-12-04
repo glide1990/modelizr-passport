@@ -1,0 +1,16 @@
+id: x_3008974597e8
+title: Passport of Kudryakov and Modelizr core
+version: 0.1.0
+parties:
+  - side: a
+    name: Passport of Kudryakov
+    model:
+      hub: passport-of-kudryakov-b80a
+      path: model
+    connector: n_5yj7utqiimid
+  - side: developer
+    name: Modelizr core
+    model:
+      hub: modelizr-core-a397
+      path: model
+    connector: n_k5wmyz8faupe
