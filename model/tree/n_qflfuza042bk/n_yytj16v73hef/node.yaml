@@ -1,0 +1,7 @@
+id: n_yytj16v73hef
+kind: net:interface
+title: Personal model
+description: 'The private connector of Kudryakov to his personal model: friends, decisions and the links to all his projects. Its repository is private, so only he and those he lets in can open it; the passport only says where it is.'
+attrs:
+  allows: change
+  repo: https://github.com/glide1990/modelizr-personal.git
