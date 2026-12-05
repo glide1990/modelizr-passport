@@ -1,0 +1,11 @@
+id: i_pq3dzi2cnt3h
+title: Move graph_explore to registry as graph.explore operation
+titleRu: Перенос graph_explore в реестр как операцию graph.explore
+lifecycle: draft
+owner: n_lb82veahfepa
+outcome: graph_explore becomes a read-only operation graph.explore in files/engine/kernel/ops.mjs, taking question and deeper flag, returning researcher toolResult. Archi chat uses it from registry instead of own tool.
+doneWhen: graph.explore operation exists in ops.mjs with question and deeper parameters, returns toolResult, Archi chat uses it from registry
+createdBy: n_lb82veahfepa
+createdVia: mcp:kudryakov
+createdAt: '2026-12-05T20:25:30.162Z'
+comment: This idea moves the graph_explore tool from being a standalone tool held by Archi chat into the kernel's operation registry (ops.mjs) as a read-only operation named graph.explore. The operation takes a question parameter and a deeper flag, and returns a researcher's toolResult. The Archi chat then consumes this operation from the registry rather than holding its own tool.
